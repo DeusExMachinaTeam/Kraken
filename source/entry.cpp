@@ -31,6 +31,7 @@
 #include "fix/difficultywndescapefix.hpp"
 #include "fix/mortarvolleylauncherfix.hpp"
 #include "fix/gunlights.hpp"
+#include "fix/trailerangle.hpp"
 #include "fix/cinematicmover.hpp"
 #include "fix/watercollidefix.hpp"
 #include "fix/thorncollide.hpp"
@@ -99,6 +100,7 @@ namespace kraken {
         fix::difficultywndescapefix::Apply();
         fix::mortarvolleylauncherfix::Apply();
         fix::gunlights::Apply();
+        fix::trailerangle::Apply();
         fix::cinematicmover::Apply();
         fix::watercollidefix::Apply();
         fix::radiomanagerfix::Apply();

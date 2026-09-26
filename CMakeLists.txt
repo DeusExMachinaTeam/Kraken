@@ -41,6 +41,7 @@ add_library(kraken SHARED
     source/fix/difficultywndescapefix.cpp
     source/fix/mortarvolleylauncherfix.cpp
     source/fix/gunlights.cpp
+    source/fix/trailerangle.cpp
     source/fix/cinematicmover.cpp
     source/fix/watercollidefix.cpp
     source/fix/thorncollide.cpp

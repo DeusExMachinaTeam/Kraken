@@ -72,6 +72,7 @@ namespace kraken {
         ConfigValue<uint32_t>                 gunlights;
         ConfigValue<uint32_t>                 radio_manager_fix; // 0 disables the RadioManager map-transition self-heal
         ConfigValue<uint32_t>                 appendix; // 0 disables Appendix (thorn) logic + the new ram-collision formulas
+        ConfigValue<float>                    trailer_max_articulation_angle; // Trailer joint limit at LP_TRAIL, in degrees
 
         // Ram collision model (vehicle/landscape impacts + Appendix thorns).
         // damage_i = clamp( coeff * (v - threshold)^exponent * massShare_i

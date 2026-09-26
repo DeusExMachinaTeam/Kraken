@@ -47,6 +47,7 @@ namespace kraken {
         this->gunlights                         = { "constants", "gunlights",                       1,     true,  0,     1           };
         this->radio_manager_fix                 = { "constants", "radio_manager_fix",               1,     true,  0,     1           };
         this->appendix                          = { "constants", "appendix",                        1,     true,  0,     1           };
+        this->trailer_max_articulation_angle    = { "trailer",   "max_articulation_angle",          180.0f,  true,  0.0f,  180.0f    };
         this->ram_speed_threshold               = { "thorncollide", "speed_threshold",              5.0f,    true,  0.0f,  1000.0f   };
         this->ram_damage_coeff                  = { "thorncollide", "damage_coeff",                 2.7f,    true,  0.0f,  100000.0f };
         this->ram_speed_exponent                = { "thorncollide", "speed_exponent",               1.0f,    true,  0.1f,  4.0f      };
@@ -127,6 +128,7 @@ namespace kraken {
         this->LoadValue(&this->gunlights);
         this->LoadValue(&this->radio_manager_fix);
         this->LoadValue(&this->appendix);
+        this->LoadValue(&this->trailer_max_articulation_angle);
         this->LoadValue(&this->ram_speed_threshold);
         this->LoadValue(&this->ram_damage_coeff);
         this->LoadValue(&this->ram_speed_exponent);
@@ -183,6 +185,7 @@ namespace kraken {
         this->DumpValue(&this->gunlights);
         this->DumpValue(&this->radio_manager_fix);
         this->DumpValue(&this->appendix);
+        this->DumpValue(&this->trailer_max_articulation_angle);
         this->DumpValue(&this->ram_speed_threshold);
         this->DumpValue(&this->ram_damage_coeff);
         this->DumpValue(&this->ram_speed_exponent);
