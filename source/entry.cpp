@@ -27,6 +27,7 @@
 #include "fix/complexschwarz.hpp"
 #include "fix/skinfix.hpp"
 #include "fix/cctlleakfix.hpp"
+#include "fix/odehashspace.hpp"
 #include "fix/locationdebug.hpp"
 #include "fix/difficultywndescapefix.hpp"
 #include "fix/mortarvolleylauncherfix.hpp"
@@ -96,6 +97,7 @@ namespace kraken {
         fix::complexschwarz::Apply();
         fix::skinfix::Apply();
         fix::cctlleakfix::Apply();
+        fix::odehashspace::Apply();
         fix::locationdebug::Apply();
         fix::difficultywndescapefix::Apply();
         fix::mortarvolleylauncherfix::Apply();

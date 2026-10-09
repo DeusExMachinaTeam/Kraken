@@ -37,6 +37,8 @@ add_library(kraken SHARED
     source/fix/complexschwarz.cpp
     source/fix/skinfix.cpp
     source/fix/cctlleakfix.cpp
+    source/fix/odehashspace.cpp
+    source/fix/odehashspace_scratch.cpp
     source/fix/locationdebug.cpp
     source/fix/difficultywndescapefix.cpp
     source/fix/mortarvolleylauncherfix.cpp

@@ -68,6 +68,7 @@ namespace kraken {
         ConfigValue<uint32_t>                 wares;
         ConfigValue<uint32_t>                 log_debug; // 0 - debug, 1 - info, 2 - warning, 3 - error, 4 - panic, 5 - none
         ConfigValue<uint32_t>                 cctl_leak_fix;
+        ConfigValue<uint32_t>                 ode_hashspace_heap;
         ConfigValue<uint32_t>                 mortarvolleylauncherfix;
         ConfigValue<uint32_t>                 gunlights;
         ConfigValue<uint32_t>                 radio_manager_fix; // 0 disables the RadioManager map-transition self-heal

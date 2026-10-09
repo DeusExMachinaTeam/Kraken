@@ -43,6 +43,7 @@ namespace kraken {
         this->cardan_fix                        = { "constants", "cardan_fix",                      1,     true,  0,     1           };
         this->wares                             = { "constants", "wares",                           0,     true,  0,     1           };
         this->cctl_leak_fix                     = { "constants", "cctl_leak_fix",                   1,     true,  0,     1           };
+        this->ode_hashspace_heap                = { "constants", "ode_hashspace_heap",              1,     true,  0,     1           };
         this->mortarvolleylauncherfix           = { "constants", "mortarvolleylauncherfix",         1,     true,  0,     1           };
         this->gunlights                         = { "constants", "gunlights",                       1,     true,  0,     1           };
         this->radio_manager_fix                 = { "constants", "radio_manager_fix",               1,     true,  0,     1           };
@@ -124,6 +125,7 @@ namespace kraken {
         this->LoadValue(&this->schwarz_overrides);
         this->LoadValue(&this->wares);
         this->LoadValue(&this->cctl_leak_fix);
+        this->LoadValue(&this->ode_hashspace_heap);
         this->LoadValue(&this->mortarvolleylauncherfix);
         this->LoadValue(&this->gunlights);
         this->LoadValue(&this->radio_manager_fix);
@@ -181,6 +183,7 @@ namespace kraken {
         this->DumpValue(&this->schwarz_overrides);
         this->DumpValue(&this->wares);
         this->DumpValue(&this->cctl_leak_fix);
+        this->DumpValue(&this->ode_hashspace_heap);
         this->DumpValue(&this->mortarvolleylauncherfix);
         this->DumpValue(&this->gunlights);
         this->DumpValue(&this->radio_manager_fix);
